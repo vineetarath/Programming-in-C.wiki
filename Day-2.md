@@ -9,7 +9,11 @@ Post error removal, the compiler takes each statement of the program and transla
 
 After the program has been translated into an equivalent assembly language program,the next step in the compilation process is to translate the assembly language statements into actual machine instructions.This step might or might not involve the execution of a separate program known as an assembler.
 
-The assembler takes each assembly language statement and converts it into a binary
-format known as object code, which is then written into another file on the system.This
-file typically has the same name as the source file under Unix, with the last letter an “o”
-(for object) instead of a “c”.
+The assembler takes each assembly language statement and converts it into a binary format known as object code, which is then written into another file on the system.This file typically has the same name as the source file under Unix, with the last letter an “o” (for object) instead of a “c”.
+
+After the program has been translated into object code, it is ready to be linked.
+
+The purpose of the linking phase is to get the program into a final
+form for execution on the computer.If the program uses other programs that were previously processed by the compiler, then during this phase the programs are linked together. Programs that are used from the system’s program library are also searched and linked together with the object program during this phase.
+
+The process of compiling and linking a program is often called building.
