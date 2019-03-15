@@ -183,6 +183,7 @@ M-Z                     Suspension enable/disable
 ^X Exit           ^V Next Page      ^N Next Line      M-/ Last Line
 
 #Compiling Your Program
+
 So, assume you type Program 3.1 into a file called prog1.c. Next, you need to
 compile the program.
 Using the GNU C compiler, this can be as simple as issuing the gcc command at the
@@ -194,4 +195,18 @@ The dollar sign is your command prompt if you’re compiling your C program from
 
 When the compiler compiles and links your program, it creates an executable version of your program. Using the GNU or standard C compiler, this program is called a.out
 
-a
+#Running Your Program
+
+You can now run the executable by simply typing its name on the command line1:
+$ a.out
+Programming is fun.
+$
+You can also specify a different name for the executable file at the time the program is compiled. This is done with the –o (that’s the letter O) option, which is followed by the name of the executable. For example, the command line
+$ gcc prog1.c –o prog1
+compiles the program prog1.c, placing the executable in the file prog1, which can subsequently
+be executed just by specifying its name:
+$ prog1
+Programming is fun.
+$ 
+
+If you get an error like this: a.out: No such file or directory, then it probably means the current directory is not in your PATH. You can either add it to your PATH or type the following instead at the command prompt: ./a.out.
