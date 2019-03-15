@@ -5,10 +5,9 @@ statements. This preprocessing phase is described in detail in Chapter 13,“The
 
 Typical errors reported during this phase of compilation might be due to an expression that has unbalanced parentheses (syntactic error), or due to the use of a variable that is not “defined” (semantic error). ...You do not have the right meaning...
 
-After the program has been translated into an equivalent assembly language program,
-the next step in the compilation process is to translate the assembly language statements
-into actual machine instructions.This step might or might not involve the execution of a
-separate program known as an assembler.
+Post error removal, the compiler takes each statement of the program and translates it into a “lower” form. On most systems, this means that each statement is translated by the compiler into the equivalent statement or statements in assembly language needed to perform the identical task.
+
+After the program has been translated into an equivalent assembly language program,the next step in the compilation process is to translate the assembly language statements into actual machine instructions.This step might or might not involve the execution of a separate program known as an assembler.
 
 The assembler takes each assembly language statement and converts it into a binary
 format known as object code, which is then written into another file on the system.This
