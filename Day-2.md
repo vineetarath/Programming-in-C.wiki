@@ -37,9 +37,11 @@ window - console
 
 IDE - Integrated Development Environment is a windows-based program that allows you to easily manage large software programs, edit files in windows, and compile, link, run, and debug your programs.
 
+IDEs:
 On Mac OS X - CodeWarrior and Xcode
 Windows - Microsoft Visual Studio
 Linux - Kylix
+Unix - vi or emacs.
 
 An interpreter analyzes
 and executes the statements of a program at the same time.This method usually allows
@@ -48,6 +50,7 @@ slower than their compiled counterparts because the program statements are not
 converted into their lowest-level form in advance of their execution.
 
 Often BASIC, Java, Unix system’s shell and Python language programmes are interpreted rather than compiled.
+
 
 
 # Compiling and Running Your First Program
@@ -65,6 +68,16 @@ int main(void)
 printf("Programming is kickass.\n");
 return 0;
 }
+
+step3:
+^o to write out
+
+step4:
+hit enter
+
+step5:
+^x to exit
+
 
 
 Main nano help text to help me cross reference:
@@ -169,3 +182,16 @@ M-Z                     Suspension enable/disable
 ^L Refresh        ^Y Prev Page      ^P Prev Line      M-\ First Line
 ^X Exit           ^V Next Page      ^N Next Line      M-/ Last Line
 
+#Compiling Your Program
+So, assume you type Program 3.1 into a file called prog1.c. Next, you need to
+compile the program.
+Using the GNU C compiler, this can be as simple as issuing the gcc command at the
+terminal followed by the filename, like this:
+$ gcc prog1.c
+$
+
+The dollar sign is your command prompt if you’re compiling your C program from the command line.Your actual command prompt might be some characters other than the dollar sign.
+
+When the compiler compiles and links your program, it creates an executable version of your program. Using the GNU or standard C compiler, this program is called a.out
+
+a
