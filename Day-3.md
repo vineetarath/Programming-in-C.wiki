@@ -100,3 +100,9 @@ as the program is being written or typed in.
 A comment can not only help you
 read through the program, but it can also help point the way to the source of the logic
 mistake.
+
+Exercises se notes :)
+1. In C, lowercase letters are significant.
+2. main is where program execution begins.
+3. Opening and closing braces enclose program statements in a routine.
+4. All program statements must be terminated by a semicolon.
