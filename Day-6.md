@@ -1,0 +1,3 @@
+Certain floating-point values cannot be exactly represented inside the computer’s memory.
+
+To display the value of a long int using printf, the letter l is used as a modifier before the integer format characters i, o, and x.This means that the format characters %li can be used to display the value of a long int in decimal format, the characters %lo can display the value in octal format, and the characters %lx can display the value in hexadecimal format.
