@@ -47,7 +47,7 @@ point numbers (values containing decimal places).
 
 > _Bool data type - store just the values 0 or 1 - for indicating an on/off, yes/no, or true/false situation.
 
-###Constant:
+### Constant:
 In C, any number, single character, or character string is known as a constant. 
 - the number 58 - constant integer value.
 - The character string - "Programming in C is fun.\n" - constant character string.
@@ -58,4 +58,24 @@ is a constant expression because each of the terms of the expression is a consta
 
 But if i were declared to be an integer variable, the expression 128 + 7 – i would not represent a constant expression.
 
-###The Basic Integer Type int
+### The Basic Integer Type int
+In C, an integer constant consists of a sequence of one or more digits. 
+A minus sign - value is negative.
+valid examples: 158, –10, and 0 
+
+> No embedded spaces are permitted between the digits,
+and values larger than 999 cannot be expressed using commas. 
+not valid: 12,000
+and must be written as 12000
+
+> Two special formats in C enable integer constants to be expressed in a base other than decimal (base 10). 
+
+> Octal notation - base-8: If first digit of the integer value is a 0 - the integer is taken as expressed in octal notation—that is, in base 8. 
+> In that case, the remaining digits of the value must be valid base-8 digits and, therefore, must be 0–7. 
+> 050 - to express the value 50 in base 8 in C, which is equivalent to the value 40 in decimal
+> octal constant 0177 - decimal value 127 (1 × 64 + 7 × 8 + 7)
+> An integer value can be displayed at the terminal in octal notation by using the format characters %o in the format string of a printf statement. 
+> In such a case, the value is displayed in octal without a leading zero. 
+> The format characters %#o do cause a leading zero to be displayed before an octal value.
+
+> If an integer constant is preceded by a zero and the letter x (either lowercase or uppercase), the value is taken as being expressed in hexadecimal (base 16) notation.
